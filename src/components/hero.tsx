@@ -1,11 +1,13 @@
 import Link from "next/link";
 import { ArrowDown, ArrowRight } from "lucide-react";
 import { event } from "@/content/events";
+import { HeroLiquidContours } from "@/components/hero-liquid-contours";
 
 export function Hero() {
   return (
     <>
       <section className="mint-hero" aria-labelledby="home-title">
+        <HeroLiquidContours />
         <div className="mint-hero-copy">
           <h1 id="home-title">
             GeeksforGeeks <span>Campus Body MIET</span>
