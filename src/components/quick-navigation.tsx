@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { Search, ArrowUpRight } from "lucide-react";
-import { roadmaps } from "@/content/roadmaps";
+import { roadmaps } from "@/features/learning/content/roadmaps";
 import { Dialog } from "./dialog";
 const pages = [
   { title: "Community home", url: "/" },

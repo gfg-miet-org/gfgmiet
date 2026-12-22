@@ -1,5 +1,5 @@
 import { test, expect } from "vitest";
-import type { Roadmap } from "@/lib/learning/types";
+import type { Roadmap } from "@/features/learning/types";
 const roadmap = {
   slug: "test",
   title: "Test",
@@ -16,7 +16,7 @@ const roadmap = {
   })),
 } as Roadmap;
 test("roadmap completion ignores duplicate and retired ids and picks a real next step", async () => {
-  const m = await import("@/lib/learning/progress").catch(() => null);
+  const m = await import("@/features/learning/progress").catch(() => null);
   expect(m?.summarizeRoadmap(roadmap, ["one", "one", "retired"])).toEqual({
     completed: 1,
     total: 3,

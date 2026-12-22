@@ -1,12 +1,12 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { roadmaps } from "@/content/roadmaps";
+import { roadmaps } from "@/features/learning/content/roadmaps";
 import { SectionTitle } from "@/components/section-title";
 import {
   LearningProvider,
   LearningStatus,
-} from "@/components/learning/provider";
-import { RoadmapProgress } from "@/components/learning/roadmap-progress";
+} from "@/features/learning/components/provider";
+import { RoadmapProgress } from "@/features/learning/components/roadmap-progress";
 export function generateStaticParams() {
   return roadmaps.map((r) => ({ slug: r.slug }));
 }

@@ -5,8 +5,8 @@ import {
   emptyLearning,
   readLocalLearning,
   writeLocalLearning,
-} from "@/lib/learning/local-state";
-import type { LearningState } from "@/lib/learning/types";
+} from "../local-state";
+import type { LearningState } from "../types";
 
 type LearningContextValue = {
   state: LearningState;

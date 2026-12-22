@@ -1,4 +1,4 @@
-import type { Roadmap } from "@/lib/learning/types";
+import type { Roadmap } from "../types";
 export const roadmaps: Roadmap[] = [
   {
     slug: "dsa-foundations",

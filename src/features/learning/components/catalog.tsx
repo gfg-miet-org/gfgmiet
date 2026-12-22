@@ -1,8 +1,8 @@
 import Link from "next/link";
 import { ArrowUpRight, BookOpen, Code2 } from "lucide-react";
-import { learningItems } from "@/content/learning";
-import { Bookmark } from "../bookmark";
-import { SectionTitle } from "../section-title";
+import { learningItems } from "../content/catalog";
+import { Bookmark } from "./bookmark";
+import { SectionTitle } from "@/components/section-title";
 import { LearningProvider, LearningStatus } from "./provider";
 export type CatalogFilters = {
   track?: string;

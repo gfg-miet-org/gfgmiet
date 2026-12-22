@@ -1,4 +1,4 @@
-import { Catalog, type CatalogFilters } from "@/components/learning/catalog";
+import { Catalog, type CatalogFilters } from "@/features/learning/components/catalog";
 export const metadata = { title: "Free resources" };
 export default async function Page({
   searchParams,

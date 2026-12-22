@@ -1,31 +1,22 @@
 # GeeksforGeeks Campus Body MIET
 
-The public website for the MIET campus body. Browse events, the team, free courses, and learning roadmaps at [gfgmiet.vercel.app](https://gfgmiet.vercel.app/). Resource bookmarks and roadmap progress are stored in the visitor’s browser.
+The public site for campus events, the team, free courses, and learning roadmaps. Visitors save bookmarks and roadmap progress in their browser. [Live site](https://gfgmiet.vercel.app/)
 
-## Local development
+## Run locally
 
-Use Node.js 24. The site runs without environment credentials or a database.
+Install Node.js 24, then run these commands from the repository root. Local development requires no service credentials.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [localhost:3100](http://localhost:3100). Verify a change with the following commands.
+Open [localhost:3100](http://localhost:3100).
 
-```sh
-npm run lint
-npm run typecheck
-npm test
-npx playwright install chromium
-npm run test:e2e
-npm run build
-```
+## Contribute
 
-Playwright uses a separate Next.js development output directory. Set `BASE_URL` to test an already-running site.
+- Find the file for an event, team entry, or learning resource and follow the steps to open a PR. [Contribution guide](CONTRIBUTING.md)
+- See how routes, shared UI, and browser learning fit together. [Architecture guide](docs/architecture/README.md)
+- Review the event source before changing published facts. [Geeks2Code 2026 content record](docs/content/geeks2code-2026.md)
 
-## Content
-
-Update the team in `src/content/team.ts`, events in `src/content/events.ts`, the learning catalog in `src/content/learning.ts`, and roadmaps in `src/content/roadmaps.ts`. Preserve existing learning IDs so saved progress and bookmarks continue to work.
-
-Event details come from [the Geeks2Code content record](docs/content/geeks2code-2026.md). For campus and privacy enquiries, use [gfg.campus.body.miet@gmail.com](mailto:gfg.campus.body.miet@gmail.com).
+For campus and privacy enquiries, email the campus body. [gfg.campus.body.miet@gmail.com](mailto:gfg.campus.body.miet@gmail.com)
