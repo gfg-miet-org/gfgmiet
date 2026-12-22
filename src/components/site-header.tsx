@@ -11,6 +11,7 @@ const primaryLinks = [
     { href: "/#about", label: "About" },
     { href: "/events", label: "Events" },
     { href: "/team", label: "Team" },
+    { href: "/#contact", label: "Contact" },
 ];
 const learningLinks = [
     { href: "/courses", label: "Courses" },
@@ -120,13 +121,13 @@ export function SiteHeader() {
                             />
                         </div>
                     </details>
-                    <Link href="/#contact">Contact</Link>
                 </nav>
                 <details className="mobile-nav">
                     <summary aria-label="Open navigation">
                         Menu <Menu size={20} aria-hidden="true" />
                     </summary>
                     <nav aria-label="Mobile navigation">
+                                        <span className="nav-group-label">General</span>
                         <NavigationLinks
                             links={primaryLinks}
                             pathname={pathname}
@@ -136,7 +137,6 @@ export function SiteHeader() {
                             links={learningLinks}
                             pathname={pathname}
                         />
-                        <Link href="/#contact">Contact</Link>
                     </nav>
                 </details>
             </div>

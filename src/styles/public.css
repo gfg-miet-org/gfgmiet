@@ -98,8 +98,8 @@ summary::-webkit-details-marker {
 :is(.submenu, .mobile-nav nav) > a {
     display: flex;
     align-items: center;
-    min-height: 44px;
-    padding: 8px 12px;
+    min-height: 30px;
+    padding: 4px 12px;
     border-radius: 6px;
 }
 :is(.submenu, .mobile-nav nav) > a:hover {
@@ -109,9 +109,24 @@ summary::-webkit-details-marker {
     display: none;
 }
 .nav-group-label {
-    padding: 12px 12px 4px;
+    display: block;
+    padding: 12px 12px 2px;
     color: #38564a;
-    font-size: 13px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    line-height: 1.6;
+}
+.mobile-nav nav > .nav-group-label:first-child {
+    padding-top: 8px;
+}
+.mobile-nav nav > .nav-group-label:not(:first-child) {
+    margin-top: 16px;
+    padding-top: 12px;
+}
+.mobile-nav nav > a:last-child {
+    margin-top: 12px;
 }
 @media (max-width: 1000px) {
     .desktop-nav {
