@@ -20,7 +20,7 @@ export function HeroLiquidContours() {
   const shouldAnimate = ready && !reducedMotion && !userPaused && isVisible && tabVisible;
   const motionState: MotionState = reducedMotion
     ? "static"
-    : userPaused
+    : userPaused || !isVisible || !tabVisible
       ? "paused"
       : "active";
 

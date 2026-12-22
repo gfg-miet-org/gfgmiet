@@ -40,9 +40,8 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       lang="en"
       data-scroll-behavior="smooth"
       className={`${geist.variable} ${jakarta.variable}`}
-      suppressHydrationWarning
     >
-      <body suppressHydrationWarning>
+      <body>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

@@ -60,4 +60,10 @@ test("the Mint hero renders flowing liquid contour lines with pause and play con
   const playButton = page.getByRole("button", { name: "Play background animation", exact: true });
   await playButton.click();
   await expect(canvas).toHaveAttribute("data-motion", "active");
+
+  await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
+  await expect(canvas).toHaveAttribute("data-motion", "paused");
+
+  await page.evaluate(() => window.scrollTo(0, 0));
+  await expect(canvas).toHaveAttribute("data-motion", "active");
 });
