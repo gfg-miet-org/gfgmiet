@@ -1,10 +1,10 @@
 "use client";
 import Link from "next/link";
-import { roadmaps } from "@/content/roadmaps";
-import { learningItems } from "@/content/learning";
-import { summarizeRoadmap } from "@/lib/learning/progress";
+import { roadmaps } from "../content/roadmaps";
+import { learningItems } from "../content/catalog";
+import { summarizeRoadmap } from "../progress";
 import { useLearning } from "./provider";
-import { Bookmark } from "../bookmark";
+import { Bookmark } from "./bookmark";
 export function ContinueLearning() {
   const l = useLearning();
   return (

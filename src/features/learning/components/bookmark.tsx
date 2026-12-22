@@ -1,6 +1,6 @@
 "use client";
 import { Bookmark as Icon } from "lucide-react";
-import { useLearning } from "./learning/provider";
+import { useLearning } from "./provider";
 export function Bookmark({
   slug,
   title = "resource bookmark",

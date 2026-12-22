@@ -1,8 +1,8 @@
 "use client";
 import { ArrowRight } from "lucide-react";
-import type { Roadmap } from "@/lib/learning/types";
-import { summarizeRoadmap } from "@/lib/learning/progress";
-import { learningItems } from "@/content/learning";
+import type { Roadmap } from "../types";
+import { summarizeRoadmap } from "../progress";
+import { learningItems } from "../content/catalog";
 import { useLearning } from "./provider";
 export function RoadmapProgress({ roadmap }: { roadmap: Roadmap }) {
   const l = useLearning(),

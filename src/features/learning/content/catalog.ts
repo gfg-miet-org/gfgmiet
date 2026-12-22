@@ -1,4 +1,4 @@
-import type { LearningItem } from "@/lib/learning/types";
+import type { LearningItem } from "../types";
 export const learningItems: LearningItem[] = [
   {
     id: "gfg-dsa",

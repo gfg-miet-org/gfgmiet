@@ -1,7 +1,7 @@
 import { test, expect } from "vitest";
 test("the curated catalog and four actionable roadmaps have valid stable references", async () => {
-  const c = await import("@/content/learning").catch(() => null),
-    r = await import("@/content/roadmaps").catch(() => null);
+  const c = await import("@/features/learning/content/catalog").catch(() => null),
+    r = await import("@/features/learning/content/roadmaps").catch(() => null);
   expect(c?.learningItems).toBeDefined();
   expect(r?.roadmaps).toBeDefined();
   if (!c || !r) return;

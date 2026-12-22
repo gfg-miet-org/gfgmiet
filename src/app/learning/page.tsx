@@ -1,8 +1,8 @@
 import {
   LearningProvider,
   LearningStatus,
-} from "@/components/learning/provider";
-import { ContinueLearning } from "@/components/learning/continue-learning";
+} from "@/features/learning/components/provider";
+import { ContinueLearning } from "@/features/learning/components/continue-learning";
 
 export const metadata = { title: "Your learning" };
 

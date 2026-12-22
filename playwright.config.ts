@@ -1,8 +1,11 @@
 import { defineConfig } from "@playwright/test";
+
+const isCI = Boolean(process.env.CI);
+
 export default defineConfig({
   testDir: "./tests/e2e",
   fullyParallel: false,
-  workers: 2,
+  workers: isCI ? 1 : 2,
   use: {
     baseURL: process.env.BASE_URL || "http://localhost:3100",
     browserName: "chromium",
@@ -11,10 +14,10 @@ export default defineConfig({
   webServer: process.env.BASE_URL
     ? undefined
     : {
-        command: "npm run dev",
+        command: isCI ? "npm start" : "npm run dev",
         url: "http://localhost:3100",
-        reuseExistingServer: true,
-        env: { E2E: "1" },
+        reuseExistingServer: !isCI,
+        env: isCI ? {} : { E2E: "1" },
         timeout: 120000,
       },
 });

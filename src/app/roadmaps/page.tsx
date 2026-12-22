@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { roadmaps } from "@/content/roadmaps";
+import { roadmaps } from "@/features/learning/content/roadmaps";
 import { SectionTitle } from "@/components/section-title";
 export const metadata = { title: "Learning roadmaps" };
 export default function Page() {
